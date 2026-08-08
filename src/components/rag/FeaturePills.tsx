@@ -55,7 +55,7 @@ export function FeaturePills({
               min={1}
               max={12}
               step={1}
-              onValueChange={(v) => onTopKChange(v[0])}
+              onValueChange={(v) => onTopKChange(v[0] ?? topK)}
             />
             <p className="text-xs text-muted-foreground">
               Higher values retrieve more context for the Mixtral summarizer.
